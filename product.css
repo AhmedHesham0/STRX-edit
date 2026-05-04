@@ -1,0 +1,61 @@
+/* PRODUCT PAGE */
+.product-page{display:flex;gap:4rem;padding:9rem 7% 5rem;max-width:1300px;margin:0 auto;align-items:flex-start}
+
+/* Gallery */
+.gallery{flex:1;position:sticky;top:100px}
+.gallery-main{border-radius:16px;overflow:hidden;background:var(--bg2);border:1px solid var(--border);margin-bottom:1rem;aspect-ratio:1;display:flex;align-items:center;justify-content:center}
+.gallery-main img{width:100%;height:100%;object-fit:cover;transition:opacity .3s}
+.gallery-thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem}
+.thumb{background:var(--bg2);border:1px solid var(--border);border-radius:10px;overflow:hidden;cursor:pointer;transition:border-color .25s;padding:0;aspect-ratio:1}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb.active,.thumb:hover{border-color:var(--accent)}
+
+/* Info */
+.product-info{flex:1;padding-top:.5rem}
+.product-title{font-size:clamp(2.2rem,4vw,3.2rem);font-weight:900;line-height:1;text-transform:uppercase;margin-bottom:1.2rem}
+.product-title span{background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.product-price-row{display:flex;align-items:center;gap:1.5rem;margin-bottom:1.5rem}
+.product-price{font-size:2.4rem;font-weight:800;color:var(--accent)}
+.product-stock{font-size:.73rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:.3rem .9rem;border-radius:20px}
+.in-stock{background:rgba(148,163,142,.15);color:var(--accent);border:1px solid var(--border-accent)}
+.product-desc{font-size:.95rem;color:var(--text2);line-height:1.9;margin-bottom:2rem;font-weight:300}
+
+/* Qty */
+.qty-row{margin-bottom:1.2rem}
+.qty-control{display:inline-flex;align-items:center;gap:1.2rem;border:1px solid var(--border);border-radius:var(--r);padding:.5rem 1rem;background:var(--bg3)}
+.qty-control button{background:none;border:none;color:var(--text2);cursor:pointer;display:flex;align-items:center;transition:color .2s;padding:.2rem}
+.qty-control button:hover{color:var(--accent)}
+.qty-control span{font-size:1.1rem;font-weight:700;min-width:24px;text-align:center}
+
+.add-cart-btn{font-size:.9rem;padding:1.1rem 2rem}
+
+/* Facts strip */
+.product-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;margin-top:2rem}
+.fact{background:var(--bg3);padding:1.2rem .5rem;text-align:center;display:flex;flex-direction:column}
+.fact-n{font-size:1.4rem;font-weight:800;color:var(--accent)}
+.fact-l{font-size:.65rem;text-transform:uppercase;letter-spacing:1px;color:var(--text3);margin-top:2px}
+
+/* Supplement section */
+.supp-section{padding:5rem 7%;background:var(--bg2);border-top:1px solid var(--border)}
+.supp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:1300px;margin:0 auto}
+.supp-card{background:var(--bg3);border:1px solid var(--border);border-radius:16px;padding:2rem 1.8rem}
+.supp-card h3{font-size:1rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--accent);margin-bottom:1.2rem}
+.supp-card p{font-size:.88rem;color:var(--text2);line-height:1.8;font-weight:300}
+.facts-table{width:100%;border-collapse:collapse;font-size:.85rem}
+.facts-table tr{border-bottom:1px solid var(--border)}
+.facts-table th{text-align:left;color:var(--text2);font-weight:400;padding:.6rem 0}
+.facts-table td{text-align:right;color:var(--text);font-weight:600;padding:.6rem 0}
+.facts-table tr.divider th{padding:.2rem 0;border-bottom:2px solid var(--text2)}
+.facts-note{font-size:.73rem;color:var(--text3);margin-top:1rem}
+.cert-list{list-style:none;font-size:.88rem;color:var(--text2);line-height:1.6}
+.cert-list li{padding:.5rem 0;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:.6rem}
+
+@media(max-width:968px){
+    .product-page{flex-direction:column;padding:8rem 5% 4rem;gap:3rem}
+    .gallery{position:static}
+    .supp-grid{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+    .product-facts{grid-template-columns:repeat(2,1fr)}
+    .gallery-thumbs{grid-template-columns:repeat(4,1fr)}
+}
